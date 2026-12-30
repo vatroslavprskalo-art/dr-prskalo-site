@@ -360,19 +360,17 @@
 </div>
 </div>
 </section>
-<!-- ============ RDV CALENDLY (INACTIF) ============
-     Module de prise de rendez-vous en ligne Calendly, désactivé pour le moment.
-     ACTIVATION : supprimer l’attribut « hidden » de la balise <section id="rdv-calendly"> ci-dessous,
+<!-- ============ RDV CALENDLY (ACTIF) ============
+     Module de prise de rendez-vous en ligne Calendly.
+     DÉSACTIVATION : remettre l’attribut « hidden » sur la balise <section id="rdv-calendly"> ci-dessous,
      puis publier (Déployer Git sur OVH).
-     Tant que la section est masquée, aucun script Calendly n’est chargé (aucun cookie tiers).
-     Une fois la section visible, le script officiel Calendly (assets.calendly.com/assets/external/widget.js)
+     Le script officiel Calendly (assets.calendly.com/assets/external/widget.js)
      n’est chargé qu’après un clic du visiteur sur le bouton « Afficher le module de réservation » :
      le visiteur est ainsi informé avant tout dépôt de cookies par Calendly.
-     Les informations Calendly figurent déjà dans mentions-legales.html (section #calendly) ;
-     y retirer la mention « non activé » lors de l’activation.
+     Les informations Calendly figurent dans mentions-legales.html (section #calendly).
      Page Calendly : https://calendly.com/vatroslav-prskalo
 -->
-<section class="section rdv-calendly" id="rdv-calendly" aria-labelledby="rdv-calendly-titre" hidden>
+<section class="section rdv-calendly" id="rdv-calendly" aria-labelledby="rdv-calendly-titre">
 <div class="container rdv-calendly-inner">
 <p class="eyebrow"><span class="hairline-x"></span>Rendez-vous</p>
 <h2 class="display-h2" id="rdv-calendly-titre"><span class="line">Prendre rendez-vous</span><span class="line"><em>en ligne</em>.</span></h2>
